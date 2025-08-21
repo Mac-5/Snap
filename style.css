@@ -1,0 +1,142 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #fafafa;
+  color: #333;
+}
+
+.header {
+  background: #fff;
+  padding: 20px 60px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  overflow: hidden;
+}
+.header a {
+  text-decoration: none;
+  color: #333;
+}
+.header li {
+  list-style: none;
+}
+.navbar-nav {
+  width: 50%;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  flex-direction: row;
+  width: 100%;
+  font-size: 0.8rem;
+}
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+  width: 20%;
+}
+.header-buttons {
+  display: flex;
+  justify-content: flex-end;
+  width: 20%;
+  align-items: center;
+  justify-content: space-evenly;
+}
+.dropdown-menu {
+  position: absolute;
+  top: 35px;
+  left: 0;
+  background: #fff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 10px 0;
+  border-radius: 8px;
+  display: none;
+  width: 150px;
+}
+
+.dropdown-menu li {
+  padding: 8px 15px;
+}
+
+.dropdown-menu li a:hover {
+  color: #000;
+}
+
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+.auth-buttons a {
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 16px;
+  color: #555;
+}
+
+.register {
+  border: 1px solid #555;
+  padding: 6px 14px;
+  border-radius: 10px;
+}
+.hero {
+  max-height: 600px;
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+  padding: 1em 10px;
+}
+
+.hero-text {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  align-content: center;
+  justify-content: center;
+  padding: 0 20px;
+}
+.hero-text h1 {
+  font-size: 5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  display: flex;
+  flex-direction: column;
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+.hero-text p {
+  font-size: 0.95rem;
+  margin: 10px 0;
+  line-height: 1.5;
+  color: #999;
+}
+.btn-primary {
+  background: #000;
+  color: #fff;
+  border: none;
+  padding: 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  margin: 13px 0;
+  width: 20%;
+  text-align: center;
+  text-decoration: none;
+}
+.hero-image {
+  width: 50%;
+  padding: 20px;
+}
+.hero-image img {
+  height: 350px;
+  width: 100%;
+}
